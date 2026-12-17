@@ -172,7 +172,7 @@ SELECT
     END AS situacion_multa
 FROM multa AS m
 RIGHT JOIN prestamo AS p
-    ON m.id_prestamo = p.id_prestamo
+    ON p.id_prestamo = m.id_prestamo
 INNER JOIN usuario AS u
     ON u.id_usuario = p.id_usuario
 INNER JOIN ejemplar AS ej
